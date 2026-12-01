@@ -1,0 +1,199 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Explore the Pixel & Brew board game library. Find games by category, vibe and availability.">
+
+    <title>Game Library | Pixel & Brew</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">
+                <img src="assets/logo-standard.svg"
+                     alt="Pixel and Brew logo">
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="games.html" aria-current="page">Game Library</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="index.html#about">About Us</a></li>
+                <li><a href="index.html#food">Food & Drinks</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- Page Introduction -->
+        <section class="library-hero">
+
+            <p class="welcome-text">LET THE GAMES BEGIN</p>
+
+            <h1>Explore Our Game Library</h1>
+
+            <p>
+                Discover your next favourite game from our collection
+                of more than 200 board games and retro experiences.
+            </p>
+
+        </section>
+
+
+        <!-- Game Library -->
+        <section class="library-section">
+
+            <div class="section-heading">
+                <h2>Find Your Perfect Game</h2>
+
+                <p>
+                    Search and filter our collection to find
+                    a game that suits your group.
+                </p>
+            </div>
+
+
+            <!-- Search and Filters -->
+            <div class="game-filters">
+
+                <div class="filter-group">
+                    <label for="gameSearch">Search Games</label>
+
+                    <input
+                        type="search"
+                        id="gameSearch"
+                        placeholder="Search by game title..."
+                    >
+                </div>
+
+
+                <div class="filter-group">
+                    <label for="categoryFilter">Category</label>
+
+                    <select id="categoryFilter">
+                        <option value="all">All Categories</option>
+                        <option value="Party">Party</option>
+                        <option value="Strategy">Strategy</option>
+                        <option value="Cooperative">Cooperative</option>
+                        <option value="Card Game">Card Game</option>
+                        <option value="Retro Video Game">Retro Video Game</option>
+                    </select>
+                </div>
+
+
+                <div class="filter-group">
+                    <label for="vibeFilter">Game Vibe</label>
+
+                    <select id="vibeFilter">
+                        <option value="all">All Vibes</option>
+                        <option value="Social">Social</option>
+                        <option value="Strategic">Strategic</option>
+                        <option value="Chill">Chill</option>
+                        <option value="Competitive">Competitive</option>
+                    </select>
+                </div>
+
+
+                <div class="filter-group">
+                    <label for="availabilityFilter">Availability</label>
+
+                    <select id="availabilityFilter">
+                        <option value="all">All Games</option>
+                        <option value="available">Available</option>
+                        <option value="unavailable">Unavailable</option>
+                    </select>
+                </div>
+
+            </div>
+
+
+            <!-- API Status -->
+            <p id="loadingMessage" class="api-message" role="status">
+                Loading games from our library...
+            </p>
+
+            <p id="errorMessage" class="api-error" role="alert" hidden>
+            </p>
+
+
+            <!-- Game Results -->
+            <div id="gameContainer" class="game-library-grid"
+                 aria-live="polite">
+            </div>
+
+
+            <p id="resultCount" class="result-count"></p>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <div class="footer-content">
+
+            <div>
+                <img src="assets/logo-icon.svg"
+                     alt="Pixel & Brew icon"
+                     class="footer-logo">
+
+                <h3>Pixel & Brew</h3>
+
+                <p>Independent Games Café</p>
+            </div>
+
+
+            <div>
+                <h3>Contact Us</h3>
+
+                <p>12 Station Approach, Newbridge, PB4 2KL</p>
+
+                <p>Phone: <a href="tel:01632960321">01632 960321</a></p>
+
+                <p>Email:
+                    <a href="mailto:hello@pixelandbrew.example">
+                        hello@pixelandbrew.example
+                    </a>
+                </p>
+            </div>
+
+
+            <div>
+                <h3>Opening Hours</h3>
+
+                <p>Monday – Thursday: 10 AM – 10 PM</p>
+                <p>Friday – Saturday: 10 AM – 11:30 PM</p>
+                <p>Sunday: 11 AM – 9 PM</p>
+                <p>Bank Holidays: 11 AM – 6 PM</p>
+            </div>
+
+        </div>
+
+        <p class="copyright">
+            &copy; 2026 Pixel & Brew. All rights reserved.
+        </p>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="js/games.js" defer></script>
+
+</body>
+</html>
